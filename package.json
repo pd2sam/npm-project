@@ -1,0 +1,23 @@
+{
+  "name": "my-npm-package",
+  "version": "2.0.0",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": ["date", "format", "utils"],
+  "author": "Rada",
+  "license": "ISC",
+  "description": "Utility library for date formatting",
+  "dependencies": {
+    "lodash": "^4.18.1"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.1",
+    "typescript": "^6.0.2"
+  }
+}
